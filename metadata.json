@@ -1,0 +1,8 @@
+{
+  "name": "Alesha — Collares y Manillas con Inventario en Vivo",
+  "description": "Tienda online artesanal de collares bañados en oro de 18k, perlas barrocas y manillas tejidas con inventario sincronizado en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alesha — Collares y Manillas con Inventario en Vivo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dafbf96634de24f9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C99E67',
+        'success': '#1E6B45',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E5',
+        'on-success-container': '#0B3B24',
+        'warning': '#9A5B13',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FDEBD3',
+        'on-warning-container': '#4D2B04',
+        'light-primary': '#5F091F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7D2234',
+        'light-on-primary-container': '#FFD9DC',
+        'light-secondary': '#7A5828',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFCF94',
+        'light-on-secondary-container': '#462B00',
+        'light-tertiary': '#004F30',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C0FFD7',
+        'light-on-tertiary-container': '#00361F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FCF9F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F3',
+        'light-surface-container': '#F0EDED',
+        'light-surface-container-high': '#EAE7E7',
+        'light-on-surface': '#1B1B1C',
+        'light-on-surface-variant': '#554243',
+        'light-outline': '#887173',
+        'light-outline-variant': '#DBC0C2',
+        'dark-primary': '#FFB2BA',
+        'dark-on-primary': '#620C22',
+        'dark-primary-container': '#7D2234',
+        'dark-on-primary-container': '#FFD9DC',
+        'dark-secondary': '#EDBF85',
+        'dark-on-secondary': '#462B00',
+        'dark-secondary-container': '#604012',
+        'dark-on-secondary-container': '#FFDDB5',
+        'dark-tertiary': '#91D5AC',
+        'dark-on-tertiary': '#003921',
+        'dark-tertiary-container': '#004F30',
+        'dark-on-tertiary-container': '#C0FFD7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#131314',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1B1B1C',
+        'dark-surface-container': '#1F2020',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-on-surface': '#E4E2E2',
+        'dark-on-surface-variant': '#DBC0C2',
+        'dark-outline': '#A38B8C',
+        'dark-outline-variant': '#554243',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <span class="font-display text-headline-lg text-light-primary tracking-tight" data-design-text-token="headline-lg">Alesha</span>
+        </a>
+        <nav aria-label="Categorías principales" class="hidden md:flex items-center gap-gutter-md">
+          <button type="button" data-nav-cat="todos" class="font-label text-label-lg text-light-primary transition-colors duration-state-change">Catálogo</button>
+          <button type="button" data-nav-cat="Collares" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Collares</button>
+          <button type="button" data-nav-cat="Manillas" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Manillas</button>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-md flex-1 max-w-md justify-end">
+        <label class="relative flex-1 hidden sm:block">
+          <span class="sr-only">Buscar collar, manilla o SKU</span>
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-gutter-md top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+          <input id="search-input" type="search" placeholder="Buscar pieza o SKU (ej. AL-COL-01)" class="w-full pl-10 pr-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border-0 text-light-on-surface placeholder:text-light-on-surface-variant font-label text-label-sm focus:ring-2 focus:ring-light-primary">
+        </label>
+
+        <div class="hidden lg:flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low tabular-nums">
+          <span class="inline-block w-2 h-2 rounded-full bg-success" data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Inventario sincronizado"></span>
+          <span class="font-label text-label-sm text-light-on-surface" id="global-stock-label" data-design-text-token="label-sm">60 unidades en stock</span>
+        </div>
+
+        <button id="open-bag-btn" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" aria-label="Abrir bolsa de compras">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Bolsa</span>
+          <span id="bag-count-badge" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary tabular-nums" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">0</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-section">
+
+    <!-- Compact Editorial Hero -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center bg-light-surface-container-low rounded-xl p-gutter-lg lg:p-gutter-xl">
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest">
+          <span class="material-symbols-outlined text-label-sm text-success" aria-hidden="true">inventory_2</span>
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Stock verificado en tiempo real</span>
+        </div>
+        <h1 class="font-display text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+          Collares y manillas con alma artesanal
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          Piezas bañadas en oro de 18k, perlas barrocas y seda trenzada. Consulta las unidades disponibles por acabado antes de agregar a tu bolsa.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+          <a href="#catalogo" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Explorar colección</span>
+          </a>
+          <button id="hero-available-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver solo disponibles</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="overflow-hidden rounded-lg aspect-[16/9] bg-light-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBx2LF87k_sA-rQ9sb6qnt4FlnAnzrGESMohf8fTzLPhLPwfAcaRfRQS8FNSn-mV4BkU4yGITl-Tm5USsPCBJiLaIyqBNSdk3HQcPYjKQbSzM8nXMt5JAjDKini7ITyx2zXJydeOXEWq9aEh5b90YOuGrAafUFdfn1LMM0Hmg2COFGWpMJiHVD0AToaEZRJy7O8y8H8nA0pkoO1svyryDN36WtrWoozVxGKSpNtH0qw4_qOeGg" alt="Collares en oro de 18k y manillas artesanales de Alesha sobre piedra travertino" class="w-full h-full object-cover" data-stitch-original-src="0d747ca6d47a808c===../../images/hero_alesha.jpg">
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog & Live Inventory Filters -->
+    <section id="catalogo" class="flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Catálogo en vivo</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" id="results-summary" data-design-text-token="body-md">
+            Mostrando 6 diseños · Inventario actualizado al instante
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtros de catálogo">
+          <button type="button" data-filter-cat="todos" aria-pressed="true" class="filter-cat-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Todos</span>
+          </button>
+          <button type="button" data-filter-cat="Collares" aria-pressed="false" class="filter-cat-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Collares</span>
+          </button>
+          <button type="button" data-filter-cat="Manillas" aria-pressed="false" class="filter-cat-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Manillas</span>
+          </button>
+          <button id="stock-only-btn" type="button" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon">
+            <span class="material-symbols-outlined text-label-lg text-success" aria-hidden="true">check_circle</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Solo en stock</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Rendered by script -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-section">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-display text-headline-md text-light-primary" data-design-text-token="headline-md">Alesha</span>
+        <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Collares y manillas hechos para durar.</span>
+      </div>
+      <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Envíos a todo el país · Inventario sincronizado</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div id="bag-overlay" class="fixed inset-0 z-40 bg-light-on-surface/30 hidden" aria-hidden="true"></div>
+  <aside id="bag-drawer" aria-label="Bolsa de compras" class="fixed top-0 right-0 z-50 min-h-screen w-full max-w-md bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-lg translate-x-full transition-transform duration-surface-enter ease-surface-enter shadow-xl">
+    <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+      <div class="flex flex-col">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Tu bolsa Alesha</h2>
+        <span class="font-label text-label-sm text-light-on-surface-variant" id="drawer-subtitle" data-design-text-token="label-sm">Las unidades se reservan de tu stock en vivo</span>
+      </div>
+      <button id="close-bag-btn" type="button" aria-label="Cerrar bolsa" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-component-id="button-icon" data-component-type="button" data-component-variant="icon">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <div id="bag-items" class="flex-1 overflow-y-auto flex flex-col gap-gutter-md">
+      <!-- Bag items rendered here -->
+    </div>
+
+    <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">Subtotal</span>
+        <span class="font-headline text-headline-md text-light-on-surface tabular-nums" id="bag-subtotal" data-design-text-token="headline-md">$0</span>
+      </div>
+      <button id="checkout-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Confirmar pedido</span>
+      </button>
+    </div>
+  </aside>
+
+  <script data-stitch-original-script="ecda532c84794414===../../images/collar_solera.jpg|||2eb18af938d8ad28===../../images/collar_camila.jpg|||4e171e62c6e54fc1===../../images/collar_sienna.jpg|||d93a74e1a4b47897===../../images/manilla_alba.jpg|||fb3ec12285fe81e0===../../images/manilla_noa.jpg|||454c9216ae0e12ef===../../images/manilla_olivia.jpg">
+    const catalog = [
+      {
+        id: 'solera',
+        sku: 'AL-COL-01',
+        name: 'Collar Solera Perla Barroca',
+        category: 'Collares',
+        price: 78000,
+        description: 'Cadena fina bañada en oro 18k con perla natural cultivada.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAVU36LMUsK2TH_ffgvuC9jKp_t6cGNS_f_z7yp5LkWI_xz3ziFowHFGCq8fSBY4UABz744bsEmwmF_k64rM1oyL4Prpjft2Rcp0tpE8BhoPBka2pKDlmHF5kxmCJ13PpIvyHPlRlxN1a9_Ium5Ta4Y1ftnm3bz7Fk5h6IZNzbtZ0lOFm5FhNxEFv0TOLbSEq7oqR3tlrnRe6GxXwuKN1pA1B4U72a-XxdZUuV6ifFhFbZzoGDHKg',
+        selectedVariant: 0,
+        variants: [
+          { label: 'Oro 18k · 40 cm', stock: 9 },
+          { label: 'Oro 18k · 45 cm', stock: 4 }
+        ]
+      },
+      {
+        id: 'camila',
+        sku: 'AL-COL-02',
+        name: 'Collar Camila Doble Cadena',
+        category: 'Collares',
+        price: 92000,
+        description: 'Doble cadena espiga con medalla lisa grabable.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNuRcI7MOylJUeKaybhF7vjiOvcyyKodDLDPLVUCvV9F7rfWl_Oo4NDAXRuUX443cobHGdnwJ96UWhPSHmfZy4_3xcsK3JU5J3emoZtn60h_bnTs1wf6XfntZk0ZPVycjRPT2t0wW29DMN-lxmo7iM90q097jN47qe5RLIXZrvGYcB06ps8Hxc4crGIils7rud8ejsZqRBpjo0zt67oI-KaZuJc50khKHD1arp7oW971mDABX47g',
+        selectedVariant: 0,
+        variants: [
+          { label: 'Oro 18k · 42 cm', stock: 2 },
+          { label: 'Plata · 42 cm', stock: 6 }
+        ]
+      },
+      {
+        id: 'sienna',
+        sku: 'AL-COL-03',
+        name: 'Collar Sienna Piedra Granate',
+        category: 'Collares',
+        price: 85000,
+        description: 'Cuentas de granate natural ensambladas a mano con broche dorado.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB4d50UiEldY5GRa6W-upVll61xbPdY6Jy9ZwAAf7hRBUb8O77G-aM0Kw4PE6MbL3ht9VHqAViQb9PvaIEOk15uSzGK4MlkL7papnY71yiESE-Ai-KWDXsX1-AyZH00aVOt4p6VCghAwIaLWt3IgxBgRXtk93dRyUatpv3gAgNP2LA1ql0y8z3QT4kk8ezpwJCKuEU5_Qv5pC6glFQ3IaFUlBxvNIlV37f02ECxwhXq_AUdtmFquQ',
+        selectedVariant: 1,
+        variants: [
+          { label: 'Granate · 38 cm', stock: 0 },
+          { label: 'Granate · 42 cm', stock: 3 }
+        ]
+      },
+      {
+        id: 'alba',
+        sku: 'AL-MAN-01',
+        name: 'Manilla Alba Seda Trenzada',
+        category: 'Manillas',
+        price: 46000,
+        description: 'Cordón de seda burdeos tejido con balines en oro 18k.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBfSirXfJOBIKlfQ5YDXpAhaxWApSEJkglxsKywH9g8SKosk_KEcOGa924nEejXCXEDH6FMQtcPWKIvfp1C_kZB6lmyGF_3DBbq2Gr1_B_g-769NcD7uHcBb3wpsrSvawITDzoCsMD8tiQKAbtQ2f-Z6_DExBghprPhMUo681Nm35Lh1xDSvVT4LvXwsp9HqRmq5JKXlr54jxZlwKKCQTzS_6bJ7xhyDRj_Q00ysSzo84GF4ev0',
+        selectedVariant: 0,
+        variants: [
+          { label: 'Burdeos · Ajustable', stock: 14 },
+          { label: 'Champán · Ajustable', stock: 5 }
+        ]
+      },
+      {
+        id: 'noa',
+        sku: 'AL-MAN-02',
+        name: 'Manilla Noa Brazalete Martillado',
+        category: 'Manillas',
+        price: 64000,
+        description: 'Set de brazalete rígido texturizado y cadena delgada.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB7zWd3JgiN7ZQ6nbOSKfYLbd92_zDuuSK7wq7qunpYH0N8iuT5-mWsQqb0CaHApt3YylCuGogpw0AORDvQHHapXZlHiymYkAkmrcjViXohMN3gb4Jgw5Jkp-YH2oT6SVa3XGc9m4bqWOJwPeidFdNAqwULiPpkKqVQN6RmaixgeBFxcURTycNfjG7UE3I5FOjkppmlhCMLUa3LP0CYq8DL5WhWh8_GEWHXZAPQqMvnmhf8wro',
+        selectedVariant: 0,
+        variants: [
+          { label: 'Oro 18k · S/M', stock: 2 },
+          { label: 'Oro 18k · M/L', stock: 7 }
+        ]
+      },
+      {
+        id: 'olivia',
+        sku: 'AL-MAN-03',
+        name: 'Manilla Olivia Perlas Finas',
+        category: 'Manillas',
+        price: 58000,
+        description: 'Perlas de río calibradas con cierre seguro tipo mosquetón.',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBErw1QDrWxknc_JzXQBDDGENjC1ruW2qySEBzVh-kzWkXagZjCcdaOA_yxvQPsQHJFaH8ILg0S4yWe7POMRNUcCe_BjH6Ivimm-VcuiuuCwA9shXBKIaN32PIiVGVtJJVwIy6FyxJKtiRJ8-2ztIQms7mIUQ3EoqF7OfCgaD8bhRwz8CkGp33Htvr0HXLC_UPReotZhEFwBKOVfeZfwG98VYVakjttZwrECT4omrKbGks78uVdoLQw',
+        selectedVariant: 0,
+        variants: [
+          { label: 'Perla · 17 cm', stock: 8 },
+          { label: 'Perla · 19 cm', stock: 0 }
+        ]
+      }
+    ];
+
+    let activeCategory = 'todos';
+    let stockOnly = false;
+    let searchQuery = '';
+    const bag = [];
+
+    const formatCOP = (val) => '$' + val.toLocaleString('es-CO');
+
+    function getStockBadgeHTML(stock) {
+      if (stock === 0) {
+        return `<span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container" data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status">
+          <span class="material-symbols-outlined text-label-sm" aria-hidden="true">block</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Agotado</span>
+        </span>`;
+      }
+      if (stock <= 3) {
+        return `<span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container tabular-nums" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status">
+          <span class="material-symbols-outlined text-label-sm" aria-hidden="true">schedule</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">¡Últimas ${stock}!</span>
+        </span>`;
+      }
+      return `<span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container tabular-nums" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status">
+        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check_circle</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">${stock} disponibles</span>
+      </span>`;
+    }
+
+    function updateGlobalCounters() {
+      const totalStock = catalog.reduce((acc, item) => acc + item.variants.reduce((s, v) => s + v.stock, 0), 0);
+      const totalBag = bag.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById('global-stock-label').textContent = `${totalStock} unidades en stock`;
+      document.getElementById('bag-count-badge').querySelector('span').textContent = totalBag;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('product-grid');
+      const filtered = catalog.filter((item) => {
+        const matchesCat = activeCategory === 'todos' || item.category === activeCategory;
+        const currentStock = item.variants[item.selectedVariant].stock;
+        const matchesStock = !stockOnly || currentStock > 0;
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q || item.name.toLowerCase().includes(q) || item.sku.toLowerCase().includes(q);
+        return matchesCat && matchesStock && matchesSearch;
+      });
+
+      document.getElementById('results-summary').textContent = `Mostrando ${filtered.length} de ${catalog.length} diseños · Inventario en vivo`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-light-surface-container-low rounded-lg p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">inventory_2</span>
+          <h3 class="font-title text-title-md text-light-on-surface">No hay piezas con ese filtro</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">Prueba cambiando la categoría o mostrando también piezas agotadas.</p>
+        </div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((item) => {
+        const variant = item.variants[item.selectedVariant];
+        const isOut = variant.stock === 0;
+        return `
+          <article
+            class="flex flex-col bg-light-surface-container-lowest rounded-lg p-gutter-md gap-gutter-md h-full"
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+          >
+            <div class="relative overflow-hidden rounded bg-light-surface-container-low aspect-[4/3]">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover" />
+              ${getStockBadgeHTML(variant.stock)}
+            </div>
+
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">${item.sku}</span>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">${formatCOP(item.price)}</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${item.name}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">${item.description}</p>
+            </header>
+
+            <div class="flex flex-wrap gap-gutter-xs">
+              ${item.variants.map((v, idx) => {
+                const selected = idx === item.selectedVariant;
+                return `<button
+                  type="button"
+                  data-product="${item.id}"
+                  data-variant="${idx}"
+                  class="variant-btn px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change ${
+                    selected
+                      ? 'bg-light-primary text-light-on-primary'
+                      : 'bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container'
+                  }"
+                >${v.label}</button>`;
+              }).join('')}
+            </div>
+
+            <footer class="mt-auto pt-gutter-xs">
+              <button
+                type="button"
+                data-add="${item.id}"
+                ${isOut ? 'disabled' : ''}
+                class="add-bag-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change ${
+                  isOut
+                    ? 'bg-light-surface-container-high text-light-on-surface-variant cursor-not-allowed'
+                    : 'bg-light-primary text-light-on-primary hover:bg-light-primary-container'
+                }"
+                data-component-id="${isOut ? 'button-primary-disabled' : 'button-primary'}"
+                data-component-type="button"
+                data-component-variant="primary"
+              >
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">${isOut ? 'Agotado en esta variante' : 'Agregar a la bolsa'}</span>
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderBag() {
+      const container = document.getElementById('bag-items');
+      const subtotalEl = document.getElementById('bag-subtotal');
+      if (bag.length === 0) {
+        container.innerHTML = `<div class="py-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">shopping_bag</span>
+          <p class="font-body text-body-md text-light-on-surface-variant text-balance">Tu bolsa está vacía. Elige un collar o manilla para reservar stock.</p>
+        </div>`;
+        subtotalEl.textContent = '$0';
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = bag.map((entry, i) => {
+        subtotal += entry.price * entry.qty;
+        return `<div class="flex items-center gap-gutter-md bg-light-surface-container-low p-gutter-sm rounded">
+          <img src="${entry.image}" alt="${entry.name}" class="w-16 h-16 rounded object-cover" />
+          <div class="flex-1 min-w-0">
+            <p class="font-title text-title-md text-light-on-surface truncate">${entry.name}</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant">${entry.variantLabel}</p>
+            <p class="font-label text-label-lg text-light-primary tabular-nums">${formatCOP(entry.price)}</p>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" data-dec="${i}" aria-label="Quitar una unidad" class="w-7 h-7 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">-</button>
+            <span class="font-mono text-mono-sm tabular-nums px-gutter-xs">${entry.qty}</span>
+            <button type="button" data-inc="${i}" aria-label="Agregar una unidad" class="w-7 h-7 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg">+</button>
+          </div>
+        </div>`;
+      }).join('');
+      subtotalEl.textContent = formatCOP(subtotal);
+    }
+
+    function openBag() {
+      document.getElementById('bag-overlay').classList.remove('hidden');
+      document.getElementById('bag-drawer').classList.remove('translate-x-full');
+    }
+
+    function closeBag() {
+      document.getElementById('bag-overlay').classList.add('hidden');
+      document.getElementById('bag-drawer').classList.add('translate-x-full');
+    }
+
+    document.addEventListener('click', (e) => {
+      const catBtn = e.target.closest('.filter-cat-btn, [data-nav-cat]');
+      if (catBtn) {
+        activeCategory = catBtn.dataset.filterCat || catBtn.dataset.navCat;
+        document.querySelectorAll('.filter-cat-btn').forEach((b) => {
+          const isSel = b.dataset.filterCat === activeCategory;
+          b.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+          b.className = `filter-cat-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change ${
+            isSel ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container'
+          }`;
+        });
+        renderGrid();
+      }
+
+      const varBtn = e.target.closest('.variant-btn');
+      if (varBtn) {
+        const item = catalog.find((p) => p.id === varBtn.dataset.product);
+        item.selectedVariant = Number(varBtn.dataset.variant);
+        renderGrid();
+      }
+
+      const addBtn = e.target.closest('.add-bag-btn');
+      if (addBtn) {
+        const item = catalog.find((p) => p.id === addBtn.dataset.add);
+        const variant = item.variants[item.selectedVariant];
+        if (variant.stock > 0) {
+          variant.stock -= 1;
+          const existing = bag.find((b) => b.id === item.id && b.variantIdx === item.selectedVariant);
+          if (existing) existing.qty += 1;
+          else bag.push({ id: item.id, variantIdx: item.selectedVariant, name: item.name, variantLabel: variant.label, price: item.price, image: item.image, qty: 1 });
+          updateGlobalCounters();
+          renderGrid();
+          renderBag();
+          openBag();
+        }
+      }
+
+      const incBtn = e.target.closest('[data-inc]');
+      if (incBtn) {
+        const entry = bag[Number(incBtn.dataset.inc)];
+        const item = catalog.find((p) => p.id === entry.id);
+        const variant = item.variants[entry.variantIdx];
+        if (variant.stock > 0) {
+          variant.stock -= 1;
+          entry.qty += 1;
+          updateGlobalCounters();
+          renderGrid();
+          renderBag();
+        }
+      }
+
+      const decBtn = e.target.closest('[data-dec]');
+      if (decBtn) {
+        const idx = Number(decBtn.dataset.dec);
+        const entry = bag[idx];
+        const item = catalog.find((p) => p.id === entry.id);
+        item.variants[entry.variantIdx].stock += 1;
+        entry.qty -= 1;
+        if (entry.qty === 0) bag.splice(idx, 1);
+        updateGlobalCounters();
+        renderGrid();
+        renderBag();
+      }
+    });
+
+    document.getElementById('stock-only-btn').addEventListener('click', (e) => {
+      stockOnly = !stockOnly;
+      const btn = e.currentTarget;
+      btn.setAttribute('aria-pressed', stockOnly ? 'true' : 'false');
+      btn.className = `inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change ${
+        stockOnly ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container'
+      }`;
+      renderGrid();
+    });
+
+    document.getElementById('hero-available-btn').addEventListener('click', () => {
+      stockOnly = true;
+      const btn = document.getElementById('stock-only-btn');
+      btn.setAttribute('aria-pressed', 'true');
+      btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change';
+      renderGrid();
+      document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById('open-bag-btn').addEventListener('click', openBag);
+    document.getElementById('close-bag-btn').addEventListener('click', closeBag);
+    document.getElementById('bag-overlay').addEventListener('click', closeBag);
+
+    updateGlobalCounters();
+    renderGrid();
+    renderBag();
+  </script>
+
+
+</body></html>
